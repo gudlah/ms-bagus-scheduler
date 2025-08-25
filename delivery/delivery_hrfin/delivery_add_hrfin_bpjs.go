@@ -1,0 +1,34 @@
+package delivery_hrfin
+
+import (
+	"encoding/json"
+	"io"
+	"ms-sv-sim/helpers"
+	"ms-sv-sim/models/dto"
+
+	"github.com/gin-gonic/gin"
+)
+
+func (delivery *HrfinDeliveryImpl) AddHrfinBpjsDelivery(ginContext *gin.Context) {
+	_, _, _, _, _, kosong := helpers.ConfigInit(ginContext)
+
+	var response dto.Res
+	var httpCode int
+
+	request, err := io.ReadAll(ginContext.Request.Body)
+	reqStruct := dto.ReqStructAddHrfinBpjs{}
+	json.Unmarshal(request, &reqStruct)
+
+	if err != nil {
+		httpCode, response = helpers.ResInvalidValue(kosong)
+	} else {
+		err := delivery.Validate.Struct(reqStruct)
+		if err != nil {
+			httpCode, response = helpers.ResInvalidValue(kosong)
+		} else {
+			httpCode, response = delivery.HrfinUsecase.AddHrfinBpjsUsecase(kosong, reqStruct)
+		}
+	}
+
+	ginContext.JSON(httpCode, response)
+}

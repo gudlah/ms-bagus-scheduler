@@ -1,0 +1,1352 @@
+{
+	"info": {
+		"_postman_id": "d86c0b90-18dc-45a6-8c8c-e63e17f02bbb",
+		"name": "ms-sv-sim",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "41311203",
+		"_collection_link": "https://aidm66.postman.co/workspace/AIDM~3fdf2f73-b19b-4acc-8454-975c6c69be88/collection/41311203-d86c0b90-18dc-45a6-8c8c-e63e17f02bbb?action=share&source=collection_link&creator=41311203"
+	},
+	"item": [
+		{
+			"name": "auth",
+			"item": [
+				{
+					"name": "Menus",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/auth/menus",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"auth",
+								"menus"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "dtm",
+			"item": [
+				{
+					"name": "Get DTM Gaji",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/gaji",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"gaji"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get DTM Kontrak Talent",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/kontrak-talent",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"kontrak-talent"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get DTM Rekruitasi",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/rekruitasi",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"rekruitasi"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get DTM Log Book",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/logbook",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"logbook"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get DTM Lembur Pres",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/lembur-pres",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"lembur-pres"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get DTM Mapping",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/mapping",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"mapping"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get DTM Kompetensi",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/kompetensi",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"kompetensi"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get DTM Role Skill Tools",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/role-skill-tools",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"role-skill-tools"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add DTM Gaji",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"Resi Animarecentia Mihardja\\r\\n\",\r\n            \"nip\": 19040,\r\n            \"kontrakSd\": \"2025-12-25T00:00:00Z\",\r\n            \"gajiGross\": 15269456,\r\n            \"gajiNet\": 11500000,\r\n            \"gaji13\": 0,\r\n            \"thr\": 0,\r\n            \"honorProyek\": \"0\",\r\n            \"penjelasan\": \"13,5 net\",\r\n            \"bpjsTkKryw\": -466920,\r\n            \"bpjsKesKryw\": -215000,\r\n            \"pph21\": -432609,\r\n            \"lemburDrHr\": 100000,\r\n            \"periode\": \"2024-03-01T00:00:00Z\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/add-gaji",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"add-gaji"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add DTM Kontrak Talent",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"apa\",\r\n            \"nip\": 123,\r\n            \"nik\": \"321\",\r\n            \"statusNikah\": \"TK/0\",\r\n            \"noKontrak\": \"A1\",\r\n            \"tglStart\": \"2023-05-15\",\r\n            \"tglStop\": \"2024-05-15\",\r\n            \"jenisKontrak\": \"add 5\",\r\n            \"tglInput\": \"2023-05-15\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/add-kontrak-talent",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"add-kontrak-talent"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add DTM Rekruitasi",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"sdfsdfdsfsdfsd\",\r\n            \"nip\": 19040,\r\n            \"nik\": \"1111\",\r\n            \"role\": \"Full Stack Konsultan\",\r\n            \"platformRekrutasi\": \"Jobstreet\",\r\n            \"nilaiTpa\": 90,\r\n            \"nilaiTestKompetensi\": 80,\r\n            \"nilaiLiveCoding\": 90,\r\n            \"nilaiWawancara\": 90,\r\n            \"ketikCepat\": 80,\r\n            \"skck\": \"yes\",\r\n            \"cekSosmed\": \"no\",\r\n            \"nilaiDu\": 90,\r\n            \"statusLulus\": \"yes\",\r\n            \"linkCv\": \"https://google.com\",\r\n            \"catatan\": \"haha\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/add-rekruitasi",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"add-rekruitasi"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add DTM Log Book",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"namaTalent\": \"Refan Halim Ansera\",\r\n            \"nip\": 22266,\r\n            \"role\": \"Konsultan IT\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 18,\r\n            \"pic\": \"Angga\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"25 Jam 00 Menit\",\r\n            \"totalLemburJam\": 25,\r\n            \"totalLemburJamAcc\": 25,\r\n            \"sisaLogbookHk\": \"-17\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-13\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"Tambahan tiap bulan sampe bulan april 2024\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Reyhan Fadhil Irianto\",\r\n            \"nip\": 21202,\r\n            \"role\": \"Data Scientist\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 18,\r\n            \"pic\": \"Angga\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"40 Jam 00 Menit\",\r\n            \"totalLemburJam\": 40,\r\n            \"totalLemburJamAcc\": 40,\r\n            \"sisaLogbookHk\": \"-18\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-14\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Bagus Ardisaputra\",\r\n            \"nip\": 19042,\r\n            \"role\": \"Data Scientist\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 18,\r\n            \"pic\": \"Dicky\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"0\",\r\n            \"totalLemburJam\": 0,\r\n            \"totalLemburJamAcc\": 0,\r\n            \"sisaLogbookHk\": \"Lengkap\",\r\n            \"pointLogbook\": 2,\r\n            \"tglPenyerahanLaporan\": \"Ontime\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-15\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 2,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"Tambahan tiap bulan\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Agung Utama Putra\",\r\n            \"nip\": 19041,\r\n            \"role\": \"Data Scientist\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 13,\r\n            \"pic\": \"Dicky\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"0\",\r\n            \"totalLemburJam\": 0,\r\n            \"totalLemburJamAcc\": 0,\r\n            \"sisaLogbookHk\": \"-15\",\r\n            \"pointLogbook\": 1,\r\n            \"tglPenyerahanLaporan\": \"Ontime\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-16\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 1,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"Tambahan tiap bulan\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Lovensia Zukruff Albasit\",\r\n            \"nip\": 22337,\r\n            \"role\": \"Konsultan IT\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 17,\r\n            \"pic\": \"Dicky\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"0\",\r\n            \"totalLemburJam\": 0,\r\n            \"totalLemburJamAcc\": 0,\r\n            \"sisaLogbookHk\": \"-3\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-17\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"Selama di jakarta sampe januari\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Johannes Christian\",\r\n            \"nip\": 22238,\r\n            \"role\": \"Data Scientist\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 18,\r\n            \"pic\": \"Tris\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"52 Jam 30 Menit\",\r\n            \"totalLemburJam\": 52.5,\r\n            \"totalLemburJamAcc\": 52.5,\r\n            \"sisaLogbookHk\": \"-18\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-18\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Tito Hartawan\",\r\n            \"nip\": 22289,\r\n            \"role\": \"Data Analyst\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 2,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 16,\r\n            \"pic\": \"Tris\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"13 Jam 40 Menit\",\r\n            \"totalLemburJam\": 13.66666667,\r\n            \"totalLemburJamAcc\": 13.66667,\r\n            \"sisaLogbookHk\": \"-11\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-19\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"Tambahan tiap bulan\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Mochamad Choirul Mutaqim\",\r\n            \"nip\": 21118,\r\n            \"role\": \"Data Analyst\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 13,\r\n            \"pic\": \"Ahmad\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"23 Jam 00 Menit\",\r\n            \"totalLemburJam\": 23,\r\n            \"totalLemburJamAcc\": 23,\r\n            \"sisaLogbookHk\": \"-1\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-20\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Syifa Ayyassy\",\r\n            \"nip\": 23393,\r\n            \"role\": \"Konsultan IT\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 17,\r\n            \"pic\": \"Angga\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"29 Jam 00 Menit\",\r\n            \"totalLemburJam\": 29,\r\n            \"totalLemburJamAcc\": 28,\r\n            \"sisaLogbookHk\": \"-1\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-21\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Alvin Muhammad Habieb\",\r\n            \"nip\": 23375,\r\n            \"role\": \"Data Scientist\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 18,\r\n            \"pic\": \"Angga\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"26 Jam 00 Menit\",\r\n            \"totalLemburJam\": 26,\r\n            \"totalLemburJamAcc\": 26,\r\n            \"sisaLogbookHk\": \"-1\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-22\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Janu Akrama Wardhana\",\r\n            \"nip\": 22326,\r\n            \"role\": \"Data Engineer\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 11,\r\n            \"pic\": \"Angga\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"28 Jam 00 Menit\",\r\n            \"totalLemburJam\": 28,\r\n            \"totalLemburJamAcc\": 21,\r\n            \"sisaLogbookHk\": \"-18\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-23\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Joy Frans Marpaung\",\r\n            \"nip\": 21185,\r\n            \"role\": \"Project Manager\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 18,\r\n            \"pic\": \"Tris\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"22 Jam 00 Menit\",\r\n            \"totalLemburJam\": 22,\r\n            \"totalLemburJamAcc\": 22,\r\n            \"sisaLogbookHk\": \"-11\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-24\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Victor Christian\",\r\n            \"nip\": 20119,\r\n            \"role\": \"Data Engineer\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 18,\r\n            \"pic\": \"Tris\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"17 Jam 05 Menit\",\r\n            \"totalLemburJam\": 17.08333333,\r\n            \"totalLemburJamAcc\": 17.08333,\r\n            \"sisaLogbookHk\": \"-2\",\r\n            \"pointLogbook\": 0,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-25\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 0,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Dita Awang Ariyanto\",\r\n            \"nip\": 22325,\r\n            \"role\": \"Data Engineer\",\r\n            \"namaSingkatanProyek\": \"AAB\",\r\n            \"client\": \"Pelni\",\r\n            \"hkCuti\": 0,\r\n            \"hkSakit\": 0,\r\n            \"hkWorkshop\": 0,\r\n            \"jmlHkMasuk\": 18,\r\n            \"pic\": \"Tris\",\r\n            \"maxHk\": 18,\r\n            \"deskripsiTotalLembur\": \"16 Jam 00 Menit\",\r\n            \"totalLemburJam\": 16,\r\n            \"totalLemburJamAcc\": 16,\r\n            \"sisaLogbookHk\": \"Lengkap\",\r\n            \"pointLogbook\": 1,\r\n            \"tglPenyerahanLaporan\": \"-\",\r\n            \"totalPointLogbook\": 0,\r\n            \"tglWaDu\": \"2025-05-25\",\r\n            \"pointWaDu\": 0,\r\n            \"tglModul\": \"2025-05-26\",\r\n            \"judulModul\": \"0\",\r\n            \"jmlSlide\": 0,\r\n            \"pointModul\": 0,\r\n            \"totalPointPrestasi\": 1,\r\n            \"wawancaraOrang\": 0,\r\n            \"trainingJam\": 0,\r\n            \"wawancara\": 0,\r\n            \"penilaian\": 8,\r\n            \"keterangan\": \"-\",\r\n            \"bulan\": \"2024-02-01\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/add-logbook",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"add-logbook"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add DTM Lembur Pres",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"John Doe\",\r\n            \"nip\": 123456,\r\n            \"noRekening\": \"9876543210\",\r\n            \"total\": 1500000.50,\r\n            \"bank\": \"Bank ABC\",\r\n            \"keterangan\": \"Lembur bulan Februari\",\r\n            \"status\": \"Pending\",\r\n            \"tglTrf\": \"2024-02-20\",\r\n            \"bulan\": \"2024-02-15\"\r\n        },\r\n        {\r\n            \"nama\": \"Jane Smith\",\r\n            \"nip\": 654321,\r\n            \"noRekening\": \"1234567890\",\r\n            \"total\": 2000000.75,\r\n            \"bank\": \"Bank XYZ\",\r\n            \"keterangan\": \"Lembur bulan Maret\",\r\n            \"status\": \"Approved\",\r\n            \"tglTrf\": \"2024-03-15\",\r\n            \"bulan\": \"2024-03-01\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/add-lembur-pres",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"add-lembur-pres"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add DTM Mapping",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"Andi Saputra\",\r\n            \"nip\": 12345678,\r\n            \"role\": \"Programmer\",\r\n            \"tim\": \"Tim A\",\r\n            \"divisiClient\": \"IT Support\",\r\n            \"bulan\": \"2024-02-01\",\r\n            \"namaSingkatanProyek\": \"AAB\"\r\n        },\r\n        {\r\n            \"nama\": \"Siti Aminah\",\r\n            \"nip\": 87654321,\r\n            \"role\": \"QA Tester\",\r\n            \"tim\": \"Tim B\",\r\n            \"divisiClient\": \"Digital Transformation\",\r\n            \"bulan\": \"2024-02-01\",\r\n            \"namaSingkatanProyek\": \"AAB\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/add-mapping",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"add-mapping"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add DTM Kompetensi",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"Andi Saputra\",\r\n            \"nip\": 12345678,\r\n            \"role\": \"Backend Developer\",\r\n            \"levelRole\": \"Middle\",\r\n            \"skill\": \"Golang\",\r\n            \"levelSkill\": \"Advanced\",\r\n            \"tool\": \"PostgreSQL\",\r\n            \"levelTool\": \"Intermediate\",\r\n            \"linkEvidence\": \"https://drive.google.com/example-evidence1\",\r\n            \"tglUpdate\": \"2024-02-15\"\r\n        },\r\n        {\r\n            \"nama\": \"Siti Aminah\",\r\n            \"nip\": 87654321,\r\n            \"role\": \"Frontend Developer\",\r\n            \"levelRole\": \"Junior\",\r\n            \"skill\": \"ReactJS\",\r\n            \"levelSkill\": \"Intermediate\",\r\n            \"tool\": \"Figma\",\r\n            \"levelTool\": \"Beginner\",\r\n            \"linkEvidence\": \"https://drive.google.com/example-evidence2\",\r\n            \"tglUpdate\": \"2024-02-20\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/add-kompetensi",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"add-kompetensi"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add DTM Role Skill Tools",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"Budi Santoso\",\r\n            \"nip\": 12345678,\r\n            \"role\": \"Backend Developer\",\r\n            \"levelRole\": \"Senior\",\r\n            \"skillset\": \"Golang\",\r\n            \"levelSkill\": \"Advanced\",\r\n            \"tool\": \"PostgreSQL\",\r\n            \"levelTool\": \"Intermediate\",\r\n            \"tglUpdate\": \"2025-06-02\"\r\n        },\r\n        {\r\n            \"nama\": \"Siti Aminah\",\r\n            \"nip\": 87654321,\r\n            \"role\": \"Frontend Developer\",\r\n            \"levelRole\": \"Junior\",\r\n            \"skillset\": \"ReactJS\",\r\n            \"levelSkill\": \"Beginner\",\r\n            \"tool\": \"Figma\",\r\n            \"levelTool\": \"Basic\",\r\n            \"tglUpdate\": \"2025-06-02\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/dtm/add-role-skill-tools",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"dtm",
+								"add-role-skill-tools"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "hrfin",
+			"item": [
+				{
+					"name": "Get HRFIN BPJS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/hrfin/bpjs",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"hrfin",
+								"bpjs"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get HRFIN Rekening",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/hrfin/rekening",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"hrfin",
+								"rekening"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get HRFIN Aset Di Talent",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/hrfin/aset-di-talent",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"hrfin",
+								"aset-di-talent"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add HRFIN BPJS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"Budi Santoso\",\r\n            \"nip\": 12345678,\r\n            \"bpjsTkTotal\": 250000.00,\r\n            \"bpjsKesTotal\": 150000.00,\r\n            \"bulan\": \"2025-06-01\"\r\n        },\r\n        {\r\n            \"nama\": \"Siti Aminah\",\r\n            \"nip\": 87654321,\r\n            \"bpjsTkTotal\": 275000.00,\r\n            \"bpjsKesTotal\": 160000.00,\r\n            \"bulan\": \"2025-06-01\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/hrfin/add-bpjs",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"hrfin",
+								"add-bpjs"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add HRFIN Rekening",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"namaTalent\": \"John Doe\",\r\n            \"nip\": 12345678,\r\n            \"noRekening\": \"1234567890\",\r\n            \"bank\": \"BCA\"\r\n        },\r\n        {\r\n            \"namaTalent\": \"Jane Smith\",\r\n            \"nip\": 87654321,\r\n            \"noRekening\": \"0987654321\",\r\n            \"bank\": \"Mandiri\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/hrfin/add-rekening",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"hrfin",
+								"add-rekening"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add HRFIN Aset Di Talent",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"John Doe\",\r\n            \"nip\": \"1234567890\",\r\n            \"namaAset\": \"Laptop Lenovo ThinkPad\",\r\n            \"spesifikasi\": \"Core i7, 16GB RAM, 512GB SSD\",\r\n            \"tglPembelian\": \"2024-12-01\",\r\n            \"statusKondisiAset\": \"Baik\",\r\n            \"tglPenyerahanKeTalent\": \"2025-01-10\",\r\n            \"tglPengembalianKeSv\": \"2025-06-01\",\r\n            \"stafPenerima\": \"Jane Smith\",\r\n            \"lokasiAset\": \"Gudang Jakarta\",\r\n            \"linkBast\": \"https://drive.google.com/file/d/abc123\"\r\n        },\r\n        {\r\n            \"nama\": \"Alice Brown\",\r\n            \"nip\": \"0987654321\",\r\n            \"namaAset\": \"Monitor Dell 24\\\"\",\r\n            \"spesifikasi\": \"1920x1080, IPS Panel\",\r\n            \"tglPembelian\": \"2024-11-20\",\r\n            \"statusKondisiAset\": \"Baru\",\r\n            \"tglPenyerahanKeTalent\": \"2025-01-15\",\r\n            \"tglPengembalianKeSv\": \"2025-06-15\",\r\n            \"stafPenerima\": \"Robert Wilson\",\r\n            \"lokasiAset\": \"Gudang Bandung\",\r\n            \"linkBast\": \"https://drive.google.com/file/d/xyz789\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/hrfin/add-aset-di-talent",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"hrfin",
+								"add-aset-di-talent"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "pmo",
+			"item": [
+				{
+					"name": "Get PMO Tagihan Project",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/pmo/tagihan-project",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"pmo",
+								"tagihan-project"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get PMO Tagihan Talent",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/pmo/tagihan-talent",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"pmo",
+								"tagihan-talent"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add PMO Tagihan Project",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"no_spk\": \"4300005275-PLO/IGP/PTT/01/2025\",\r\n            \"nama_pekerjaan\": \"Pengadaan Jasa Konsultasi Enterprose Security Architecture Playbook\",\r\n            \"singkatan\": \"PlaybookBRI\",\r\n            \"client\": \"ISC_BRI\",\r\n            \"tgl_start\": \"2024-06-03\",\r\n            \"tgl_stop\": \"2024-12-03\",\r\n            \"harga_dg_ppn\": 200000000,\r\n            \"harga_tnp_ppn\": 180180180.1801802,\r\n            \"no_termin\": \"T1\",\r\n            \"jml_tagihan\": 1,\r\n            \"tgl_tagihan\": \"2025-01-03\",\r\n            \"tgl_masuk\": \"2024-12-03\",\r\n            \"status\": \"Running\",\r\n            \"penjelasan\": \"-\",\r\n            \"sisa_termin_blm_tertagih\": \"T2\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/pmo/add-tagihan-project",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"pmo",
+								"add-tagihan-project"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add PMO Tagihan Talent",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"id\": 1,\r\n            \"nama\": \"Budi Santoso\",\r\n            \"nip\": 12345678,\r\n            \"roleDiClient\": \"System Analyst\",\r\n            \"role\": \"Backend Developer\",\r\n            \"tim\": \"TIM A\",\r\n            \"divisiClient\": \"IT Delivery\",\r\n            \"picClient\": \"Siti Aminah\",\r\n            \"singkatanProyek\": \"PRJ001\",\r\n            \"jmlTagihanMandaysPlan\": 20.5,\r\n            \"jmlTagihanMandaysActual\": 18.0,\r\n            \"termin\": \"Termin 1\",\r\n            \"tglStartTermin\": \"2025-05-01\",\r\n            \"tglStopTermin\": \"2025-05-31\",\r\n            \"bulanTagihan\": \"2025-05-01\",\r\n            \"status1\": \"2025-05-03\",\r\n            \"status2\": \"2025-05-04\",\r\n            \"penjelasan\": \"Tagihan bulan Mei untuk kerja tim A pada proyek PRJ001\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/pmo/add-tagihan-talent",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"pmo",
+								"add-tagihan-talent"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "prcm",
+			"item": [
+				{
+					"name": "Get PRCM Deliverable",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/prcm/deliverable",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"prcm",
+								"deliverable"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add PRCM Deliverable",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"noSpk\": \"4300005275-PLO/IGP/PTT/01/2025\",\r\n            \"namaPekerjaan\": \"Pengadaan Jasa Konsultasi Enterprose Security Architecture Playbook\",\r\n            \"singkatan\": \"PlaybookBRI\",\r\n            \"divisiClient\": \"ISC_BRI\",\r\n            \"tglStart\": \"2024-06-03\",\r\n            \"tglStop\": \"2024-12-03\",\r\n            \"namaPm\": \"Tris\",\r\n            \"namaTim\": \"Irham\",\r\n            \"deliverableLink\": \"link google drive\",\r\n            \"availableAtSvbox\": \"link svbox\",\r\n            \"availableAtDrc\": \"link\",\r\n            \"statusProyek\": \"running\",\r\n            \"availableAtKms\": true,\r\n            \"availableAtApps\": true\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/prcm/add-deliverable",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"prcm",
+								"add-deliverable"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "svi",
+			"item": [
+				{
+					"name": "Get SVI Project Monitoring",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/project-monitoring",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"project-monitoring"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get SVI Daftar Karyawan",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/daftar-karyawan",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"daftar-karyawan"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get SVI Manajemen Mutu",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/manajemen-mutu",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"manajemen-mutu"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get SVI Sales",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/sales",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"sales"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get SVI Bast",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/bast",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"bast"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get SVI Risk Reg",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/risk-reg",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"risk-reg"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVI Project Monitoring",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"tglSpk\": \"2025-06-04\",\r\n            \"noSpk\": \"SPK-001\",\r\n            \"namaPekerjaan\": \"Implementasi Sistem ABC\",\r\n            \"link\": \"https://contoh.link/proyek\",\r\n            \"namaDoc\": \"Dokumen Proyek ABC\",\r\n            \"namaSingkatanProyek\": \"ABC\",\r\n            \"divisiClient\": \"IT\",\r\n            \"pmSvi\": \"John Doe\",\r\n            \"picClient\": \"Jane Smith\",\r\n            \"tglStart\": \"2025-06-10\",\r\n            \"tglStop\": \"2025-12-31\",\r\n            \"durasiKeSkrg\": 3,\r\n            \"jmlBlnProyek\": 6,\r\n            \"hargaDgPpn\": 110000000,\r\n            \"hargaTnpPpn\": 100000000,\r\n            \"jumlahTim\": 5,\r\n            \"ratePlan\": 2000000,\r\n            \"kategoriPlan\": \"A\",\r\n            \"rateActual\": 1800000,\r\n            \"kategoriActual\": \"B\",\r\n            \"tim\": \"Team Alpha\",\r\n            \"statusProject\": \"Berjalan\",\r\n            \"jmlTermin\": 4,\r\n            \"terminTerbayar\": 2,\r\n            \"sisaTerminBlmTerbayar\": 2,\r\n            \"statusTerminTerakhir\": \"Lunas sebagian\",\r\n            \"noAddProyek\": \"ADD-001\",\r\n            \"terminAdd\": 1,\r\n            \"hasilSurveyKepuasanPelanggan\": \"Sangat Puas\",\r\n            \"linkSurveyKepuasanPelanggan\": \"https://contoh.link/survey\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/add-project-monitoring",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"add-project-monitoring"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVI Daftar Karyawan",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"nama\": \"Ahmad Santoso\",\r\n            \"nip\": \"198705162020121001\",\r\n            \"nik\": \"3174091605870001\",\r\n            \"tglLahir\": \"1987-05-16\",\r\n            \"alamatKtp\": \"Jl. Melati No. 123, Jakarta\",\r\n            \"alamatTempatTinggal\": \"Apartemen Green Park, Jakarta Selatan\",\r\n            \"statusPernikahan\": \"Menikah\",\r\n            \"agama\": \"Islam\",\r\n            \"jenjangPendidikan\": \"S2\",\r\n            \"jurusan\": \"Teknik Informatika\",\r\n            \"universitas\": \"Universitas Indonesia\",\r\n            \"role\": \"Software Engineer\",\r\n            \"statusKaryawan\": \"Aktif\"\r\n        },\r\n        {\r\n            \"nama\": \"Dewi Kartika\",\r\n            \"nip\": \"199003252021112002\",\r\n            \"nik\": \"3201062503900002\",\r\n            \"tglLahir\": \"1990-03-25\",\r\n            \"alamatKtp\": \"Jl. Kenanga No. 45, Bandung\",\r\n            \"alamatTempatTinggal\": \"Kos Bu Ani, Bandung Wetan\",\r\n            \"statusPernikahan\": \"Belum Menikah\",\r\n            \"agama\": \"Kristen\",\r\n            \"jenjangPendidikan\": \"S1\",\r\n            \"jurusan\": \"Akuntansi\",\r\n            \"universitas\": \"Universitas Padjadjaran\",\r\n            \"role\": \"Finance Staff\",\r\n            \"statusKaryawan\": \"Kontrak\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/add-daftar-karyawan",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"add-daftar-karyawan"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVI Manajemen Mutu",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"divisi\": \"Divisi A\",\r\n            \"mutu\": \"Kualitas Produk\",\r\n            \"target\": \"95%\",\r\n            \"satuan\": \"Persentase\",\r\n            \"capaianBulanan\": \"93%\",\r\n            \"bulan\": \"2025-06-01\",\r\n            \"agregasiCapaianTahunan\": \"94%\",\r\n            \"tahun\": 2025,\r\n            \"passMutu\": true,\r\n            \"linkEvidence\": \"https://example.com/evidence.pdf\",\r\n            \"deskripsi\": \"Kualitas produk tetap stabil bulan ini.\"\r\n        },\r\n        {\r\n            \"divisi\": \"Divisi B\",\r\n            \"mutu\": \"Kecepatan Pengiriman\",\r\n            \"target\": \"90%\",\r\n            \"satuan\": \"Persentase\",\r\n            \"capaianBulanan\": \"88%\",\r\n            \"bulan\": \"2025-06-01\",\r\n            \"agregasiCapaianTahunan\": \"89%\",\r\n            \"tahun\": 2025,\r\n            \"passMutu\": false,\r\n            \"linkEvidence\": \"https://example.com/evidence2.pdf\",\r\n            \"deskripsi\": \"Perlu peningkatan dalam pengiriman tepat waktu.\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/add-manajemen-mutu",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"add-manajemen-mutu"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVI Sales",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"namaProyek\": \"Proyek A\",\r\n            \"jenisProyek\": \"Internal\",\r\n            \"divClient\": \"Divisi Teknologi\",\r\n            \"divisiSales\": \"Sales Region 1\",\r\n            \"hasilFeasibilityProyek\": \"Layak untuk dilanjutkan\",\r\n            \"linkProTekNDokNonTek\": \"https://example.com/dokumen-proyek-a\",\r\n            \"picAwalSales\": \"Budi Santoso\",\r\n            \"pemetaanTim\": \"Tim A, Tim B\",\r\n            \"tglSubmitProposal\": \"2025-06-04\",\r\n            \"status\": \"Pending\"\r\n        },\r\n        {\r\n            \"namaProyek\": \"Proyek B\",\r\n            \"jenisProyek\": \"Eksternal\",\r\n            \"divClient\": \"Divisi Operasional\",\r\n            \"divisiSales\": \"Sales Region 2\",\r\n            \"hasilFeasibilityProyek\": \"Masih dalam evaluasi\",\r\n            \"linkProTekNDokNonTek\": \"https://example.com/dokumen-proyek-b\",\r\n            \"picAwalSales\": \"Siti Aminah\",\r\n            \"pemetaanTim\": \"Tim C\",\r\n            \"tglSubmitProposal\": \"2025-06-05\",\r\n            \"status\": \"Draft\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/add-sales",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"add-sales"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVI Bast",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"namaProyek\": \"Implementasi ERP ABC\",\r\n            \"linkDeliveryProyek\": \"https://example.com/delivery\",\r\n            \"startDateProyek\": \"2025-06-01\",\r\n            \"endDateProyek\": \"2025-09-30\",\r\n            \"projectManager\": \"John Doe\",\r\n            \"tanggalBast\": \"2025-10-01\",\r\n            \"linkBast\": \"https://example.com/bast\",\r\n            \"tanggalBak\": \"2025-10-05\",\r\n            \"linkBak\": \"https://example.com/bak\",\r\n            \"tanggalBap\": \"2025-10-10\",\r\n            \"linkBap\": \"https://example.com/bap\",\r\n            \"status\": true\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/add-bast",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"add-bast"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVI Risk Reg",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"riskId\": 1,\r\n            \"kategori\": \"Operasional\",\r\n            \"rangkuman\": \"Potensi keterlambatan pengiriman barang\",\r\n            \"lokasi\": \"Gudang Jakarta\",\r\n            \"pemilik\": \"Tim Logistik\",\r\n            \"kontrolEksisting\": \"Pemantauan rutin harian\",\r\n            \"likelihood\": 3,\r\n            \"dampak\": 4,\r\n            \"skorAwal\": 12,\r\n            \"tingkatAwal\": \"Sedang\",\r\n            \"pilihanPenanganan\": \"Mitigasi\",\r\n            \"kontrolDiusulkan\": \"Implementasi sistem pelacakan otomatis\",\r\n            \"likelihoodPasca\": 2,\r\n            \"dampakPasca\": 3,\r\n            \"skorPasca\": 6,\r\n            \"tingkatPasca\": \"Rendah\",\r\n            \"keterangan\": \"Evaluasi berkala setiap 3 bulan\",\r\n            \"referensi\": \"SOP-LOG-2023-01\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svi/add-risk-reg",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svi",
+								"add-risk-reg"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "svmo",
+			"item": [
+				{
+					"name": "Get SVMO Event",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svmo/event",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svmo",
+								"event"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get SVMO Check Ops",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svmo/check-ops",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svmo",
+								"check-ops"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get SVMO Daftar Peserta",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"page\": 1,\r\n    \"limit\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svmo/daftar-peserta",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svmo",
+								"daftar-peserta"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVMO Event",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"jenisEvent\": \"Seminar Nasional\",\r\n            \"inisiator\": \"Universitas ABC\",\r\n            \"tema\": \"Inovasi Teknologi untuk Masa Depan\",\r\n            \"judulEvent\": \"Teknologi dan Masa Depan\",\r\n            \"speaker\": \"Dr. John Doe\",\r\n            \"statusPembuatanFlyer\": \"Selesai\",\r\n            \"jmlPenyusunanSesi\": 3,\r\n            \"penyebaranMarketing\": \"Email dan Media Sosial\",\r\n            \"identifikasiMateri\": \"AI, Big Data, IoT\",\r\n            \"tglAcaraStart\": \"2025-06-10\",\r\n            \"tglAcaraStop\": \"2025-06-12\",\r\n            \"status\": \"Aktif\",\r\n            \"linkKepuasanPeserta\": \"https://example.com/form-kepuasan\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svmo/add-event",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svmo",
+								"add-event"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVMO Daftar Peserta",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"id\": 1,\r\n            \"bpIbu\": \"123456789\",\r\n            \"nama\": \"Andi Saputra\",\r\n            \"email\": \"andi.saputra@example.com\",\r\n            \"hpPeserta\": \"081234567890\",\r\n            \"institusi\": \"Universitas Contoh\",\r\n            \"jabatan\": \"Mahasiswa\",\r\n            \"alamat\": \"Jl. Merdeka No. 10, Jakarta\",\r\n            \"contactPerson\": \"Budi Santoso\",\r\n            \"contactPersonEmail\": \"budi.santoso@example.com\",\r\n            \"contactPersonTelp\": \"0211234567\",\r\n            \"contactPersonHp\": \"081298765432\",\r\n            \"statusPembayaran\": \"Lunas\",\r\n            \"scheduleHotel\": \"2025-06-10 s/d 2025-06-12\",\r\n            \"statusInvoice\": \"Terbayar\",\r\n            \"namaEvent\": \"Seminar Nasional Teknologi\",\r\n            \"tglEventStart\": \"2025-06-10\",\r\n            \"keterangan\": \"Peserta VIP\",\r\n            \"createdAt\": \"2025-05-01T10:00:00Z\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svmo/add-daftar-peserta",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svmo",
+								"add-daftar-peserta"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add SVMO Check Ops",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"payload\": [\r\n        {\r\n            \"judulEvent\": \"Nama Event Webinar Series #1\",\r\n            \"jenisEvent\": \"Webinar\",\r\n            \"tglAcaraStart\": \"2025-07-20T09:00:00Z\",\r\n            \"tglAcaraStop\": \"2025-07-20T11:00:00Z\",\r\n            \"keterangan\": \"Keterangan umum mengenai event ini.\",\r\n            \"persiapanPeserta1Pic\": \"Nama PIC Peserta 1\",\r\n            \"persiapanPeserta1Checklist\": false,\r\n            \"persiapanPeserta1Keterangan\": \"Keterangan untuk persiapan peserta 1\",\r\n            \"persiapanPeserta2Pic\": \"Nama PIC Peserta 2\",\r\n            \"persiapanPeserta2Checklist\": false,\r\n            \"persiapanPeserta2Keterangan\": \"Keterangan untuk persiapan peserta 2\",\r\n            \"persiapanMateriPic\": \"Nama PIC Materi\",\r\n            \"persiapanMateriChecklist\": true,\r\n            \"persiapanMateriKeterangan\": \"Materi sudah siap.\",\r\n            \"persiapanMateriH234Pic\": \"Nama PIC Materi H-2/3/4\",\r\n            \"persiapanMateriH234Checklist\": false,\r\n            \"persiapanMateriH234Keterangan\": \"Keterangan untuk persiapan materi H-2/3/4\",\r\n            \"persiapanLinkMateriPembahasanPic\": \"Nama PIC Link Materi\",\r\n            \"persiapanLinkMateriPembahasanChecklist\": false,\r\n            \"persiapanLinkMateriPembahasanKeterangan\": \"Keterangan untuk link materi dan pembahasan\",\r\n            \"aktivitasPemaparanMateriLinkZoomPic\": \"Nama PIC Link Zoom\",\r\n            \"aktivitasPemaparanMateriLinkZoomChecklist\": true,\r\n            \"aktivitasPemaparanMateriLinkZoomKeterangan\": \"Link Zoom sudah dibuat.\",\r\n            \"aktivitasPemaparanMateriCvNarasumberPic\": \"Nama PIC CV Narasumber\",\r\n            \"aktivitasPemaparanMateriCvNarasumberChecklist\": true,\r\n            \"aktivitasPemaparanMateriCvNarasumberKeterangan\": \"CV narasumber telah diterima.\",\r\n            \"aktivitasPemaparanMateriJadwalAcaraPic\": \"Nama PIC Jadwal\",\r\n            \"aktivitasPemaparanMateriJadwalAcaraChecklist\": false,\r\n            \"aktivitasPemaparanMateriJadwalAcaraKeterangan\": \"Menunggu konfirmasi final jadwal.\",\r\n            \"aktivitasPemaparanMateriAbsensiPic\": \"Nama PIC Absensi\",\r\n            \"aktivitasPemaparanMateriAbsensiChecklist\": false,\r\n            \"aktivitasPemaparanMateriAbsensiKeterangan\": \"Link absensi akan dibuat H-1.\",\r\n            \"aktivitasPemaparanMateriBackgroundPembicaraPic\": \"Nama PIC Background\",\r\n            \"aktivitasPemaparanMateriBackgroundPembicaraChecklist\": false,\r\n            \"aktivitasPemaparanMateriBackgroundPembicaraKeterangan\": \"Keterangan untuk background pembicara\",\r\n            \"aktivitasPemaparanMateriMateriPic\": \"Nama PIC Materi\",\r\n            \"aktivitasPemaparanMateriMateriChecklist\": true,\r\n            \"aktivitasPemaparanMateriMateriKeterangan\": \"Materi final sudah diterima.\",\r\n            \"aktivitasPemaparanMateriModeratorPic\": \"Nama PIC Moderator\",\r\n            \"aktivitasPemaparanMateriModeratorChecklist\": true,\r\n            \"aktivitasPemaparanMateriModeratorKeterangan\": \"Moderator sudah dikonfirmasi.\",\r\n            \"aktivitasUjianFormSoalTestPic\": \"Nama PIC Form Ujian\",\r\n            \"aktivitasUjianFormSoalTestChecklist\": false,\r\n            \"aktivitasUjianFormSoalTestKeterangan\": \"Form soal sedang dalam peninjauan.\",\r\n            \"aktivitasPenilaianAcaraFormPic\": \"Nama PIC Form Penilaian\",\r\n            \"aktivitasPenilaianAcaraFormChecklist\": false,\r\n            \"aktivitasPenilaianAcaraFormKeterangan\": \"Form penilaian akan disiapkan.\",\r\n            \"administrasiSuratPenugasanPic\": \"Nama PIC Administrasi\",\r\n            \"administrasiSuratPenugasanChecklist\": false,\r\n            \"administrasiSuratPenugasanKeterangan\": \"Keterangan untuk surat penugasan.\",\r\n            \"administrasiCaraPenagihanPic\": \"Nama PIC Administrasi\",\r\n            \"administrasiCaraPenagihanChecklist\": false,\r\n            \"administrasiCaraPenagihanKeterangan\": \"Keterangan untuk cara penagihan.\",\r\n            \"administrasiSuratPernyataanPic\": \"Nama PIC Administrasi\",\r\n            \"administrasiSuratPernyataanChecklist\": false,\r\n            \"administrasiSuratPernyataanKeterangan\": \"Keterangan untuk surat pernyataan.\",\r\n            \"administrasiMateriPrintPic\": \"Nama PIC Administrasi\",\r\n            \"administrasiMateriPrintChecklist\": false,\r\n            \"administrasiMateriPrintKeterangan\": \"Keterangan untuk print materi.\",\r\n            \"reportPenyusunanPic\": \"Nama PIC Report\",\r\n            \"reportPenyusunanChecklist\": false,\r\n            \"reportPenyusunanKeterangan\": \"Penyusunan report akan dilakukan setelah acara.\",\r\n            \"reportPengumpulanTugasPic\": \"Nama PIC Report\",\r\n            \"reportPengumpulanTugasChecklist\": false,\r\n            \"reportPengumpulanTugasKeterangan\": \"Keterangan untuk report pengumpulan tugas.\",\r\n            \"reportAbsensiPic\": \"Nama PIC Report\",\r\n            \"reportAbsensiChecklist\": false,\r\n            \"reportAbsensiKeterangan\": \"Keterangan untuk report absensi.\",\r\n            \"status\": \"DRAFT\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{hostLokal}}/svmo/add-check-ops",
+							"host": [
+								"{{hostLokal}}"
+							],
+							"path": [
+								"svmo",
+								"add-check-ops"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "hostLokal",
+			"value": "http://localhost:8091",
+			"type": "string"
+		},
+		{
+			"key": "hostDev",
+			"value": "http://172.16.29.51/gateway/sim",
+			"type": "string"
+		}
+	]
+}
