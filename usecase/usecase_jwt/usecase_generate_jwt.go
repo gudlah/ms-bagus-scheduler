@@ -1,8 +1,8 @@
 package usecase_jwt
 
 import (
-	jwtHelpers "ms-sv-sim/helpers/jwt"
-	"ms-sv-sim/models/dto"
+	jwtHelpers "ms-bagus-scheduler/helpers/jwt"
+	"ms-bagus-scheduler/models/dto"
 	"time"
 )
 

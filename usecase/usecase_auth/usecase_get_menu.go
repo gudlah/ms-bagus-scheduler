@@ -1,8 +1,8 @@
 package usecase_auth
 
 import (
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
 )
 
 func (usecase *AuthUsecaseImpl) GetMenuUsecase(kosong interface{}, userId string) (httpCode int, res dto.Res) {

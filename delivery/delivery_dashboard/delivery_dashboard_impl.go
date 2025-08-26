@@ -1,7 +1,7 @@
 package delivery_dashboard
 
 import (
-	"ms-sv-sim/usecase/usecase_dashboard"
+	"ms-bagus-scheduler/usecase/usecase_dashboard"
 )
 
 type DashboardDeliveryImpl struct {

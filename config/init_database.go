@@ -2,8 +2,8 @@ package config
 
 import (
 	"fmt"
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
 
 	_ "github.com/lib/pq"
 	"gorm.io/driver/postgres"

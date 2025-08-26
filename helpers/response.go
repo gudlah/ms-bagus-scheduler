@@ -1,6 +1,6 @@
 package helpers
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 func ResSuccess(isSuccess bool, responseCode string, message string, data interface{}) (int, dto.Res) {
 	return 200, dto.Res{

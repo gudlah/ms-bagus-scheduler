@@ -1,7 +1,7 @@
 package delivery_auth
 
 import (
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/models/dto"
 
 	"github.com/gin-gonic/gin"
 )

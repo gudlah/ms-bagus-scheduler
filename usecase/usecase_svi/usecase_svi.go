@@ -1,6 +1,6 @@
 package usecase_svi
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 type SviUsecase interface {
 	GetSviProjectMonitoringUsecase(kosong interface{}, bodyRequest dto.ReqStructPaginationGeneral) (int, dto.Res)

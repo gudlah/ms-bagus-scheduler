@@ -1,8 +1,8 @@
 package usecase_auth
 
 import (
-	"ms-sv-sim/repository/repository_database"
-	"ms-sv-sim/usecase/usecase_jwt"
+	"ms-bagus-scheduler/repository/repository_database"
+	"ms-bagus-scheduler/usecase/usecase_jwt"
 )
 
 type AuthUsecaseImpl struct {

@@ -1,8 +1,8 @@
 package usecase_prcm
 
 import (
-	"ms-sv-sim/models/dto"
-	"ms-sv-sim/repository/repository_database"
+	"ms-bagus-scheduler/models/dto"
+	"ms-bagus-scheduler/repository/repository_database"
 )
 
 type PrcmUsecaseImpl struct {

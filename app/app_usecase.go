@@ -1,16 +1,16 @@
 package app
 
 import (
-	"ms-sv-sim/models/dto"
-	"ms-sv-sim/usecase/usecase_auth"
-	"ms-sv-sim/usecase/usecase_dashboard"
-	"ms-sv-sim/usecase/usecase_dtm"
-	"ms-sv-sim/usecase/usecase_hrfin"
-	"ms-sv-sim/usecase/usecase_jwt"
-	"ms-sv-sim/usecase/usecase_pmo"
-	"ms-sv-sim/usecase/usecase_prcm"
-	"ms-sv-sim/usecase/usecase_svi"
-	"ms-sv-sim/usecase/usecase_svmo"
+	"ms-bagus-scheduler/models/dto"
+	"ms-bagus-scheduler/usecase/usecase_auth"
+	"ms-bagus-scheduler/usecase/usecase_dashboard"
+	"ms-bagus-scheduler/usecase/usecase_dtm"
+	"ms-bagus-scheduler/usecase/usecase_hrfin"
+	"ms-bagus-scheduler/usecase/usecase_jwt"
+	"ms-bagus-scheduler/usecase/usecase_pmo"
+	"ms-bagus-scheduler/usecase/usecase_prcm"
+	"ms-bagus-scheduler/usecase/usecase_svi"
+	"ms-bagus-scheduler/usecase/usecase_svmo"
 )
 
 type UsecaseAppResult struct {

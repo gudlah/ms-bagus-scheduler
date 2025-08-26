@@ -1,7 +1,7 @@
 package delivery_auth
 
 import (
-	"ms-sv-sim/helpers"
+	"ms-bagus-scheduler/helpers"
 
 	"github.com/gin-gonic/gin"
 )

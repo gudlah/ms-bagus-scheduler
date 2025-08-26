@@ -1,6 +1,6 @@
 package usecase_pmo
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 type PmoUsecase interface {
 	GetPmoTagihanProjectUsecase(kosong interface{}, bodyRequest dto.ReqStructPaginationGeneral) (int, dto.Res)

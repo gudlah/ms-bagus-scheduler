@@ -1,4 +1,4 @@
-module ms-sv-sim
+module ms-bagus-scheduler
 
 go 1.21
 

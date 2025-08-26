@@ -1,9 +1,9 @@
 package usecase_svmo
 
 import (
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
-	"ms-sv-sim/models/entity"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
+	"ms-bagus-scheduler/models/entity"
 )
 
 func (usecase *SvmoUsecaseImpl) AddSvmoDaftarPesertaUsecase(kosong interface{}, bodyRequest dto.ReqStructAddSvmoDaftarPeserta) (httpCode int, res dto.Res) {

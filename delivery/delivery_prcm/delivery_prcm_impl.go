@@ -1,7 +1,7 @@
 package delivery_prcm
 
 import (
-	"ms-sv-sim/usecase/usecase_prcm"
+	"ms-bagus-scheduler/usecase/usecase_prcm"
 
 	"github.com/go-playground/validator/v10"
 )

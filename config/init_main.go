@@ -1,8 +1,8 @@
 package config
 
 import (
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
 
 	"github.com/go-playground/validator/v10"
 	"gorm.io/gorm"

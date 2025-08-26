@@ -1,15 +1,15 @@
 package app
 
 import (
-	"ms-sv-sim/delivery/delivery_auth"
-	"ms-sv-sim/delivery/delivery_dashboard"
-	"ms-sv-sim/delivery/delivery_dtm"
-	"ms-sv-sim/delivery/delivery_hrfin"
-	"ms-sv-sim/delivery/delivery_jwt"
-	"ms-sv-sim/delivery/delivery_pmo"
-	"ms-sv-sim/delivery/delivery_prcm"
-	"ms-sv-sim/delivery/delivery_svi"
-	"ms-sv-sim/delivery/delivery_svmo"
+	"ms-bagus-scheduler/delivery/delivery_auth"
+	"ms-bagus-scheduler/delivery/delivery_dashboard"
+	"ms-bagus-scheduler/delivery/delivery_dtm"
+	"ms-bagus-scheduler/delivery/delivery_hrfin"
+	"ms-bagus-scheduler/delivery/delivery_jwt"
+	"ms-bagus-scheduler/delivery/delivery_pmo"
+	"ms-bagus-scheduler/delivery/delivery_prcm"
+	"ms-bagus-scheduler/delivery/delivery_svi"
+	"ms-bagus-scheduler/delivery/delivery_svmo"
 
 	"github.com/go-playground/validator/v10"
 )

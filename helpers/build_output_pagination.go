@@ -1,6 +1,6 @@
 package helpers
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 func BuildOutputPagination(param dto.ParamPaginationRequirement) (pagination dto.ResPagination, httpCode int, res dto.Res) {
 	pagination = dto.ResPagination{

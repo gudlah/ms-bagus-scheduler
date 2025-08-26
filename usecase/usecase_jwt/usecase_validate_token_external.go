@@ -1,9 +1,9 @@
 package usecase_jwt
 
 import (
-	"ms-sv-sim/helpers"
-	jwtHelpers "ms-sv-sim/helpers/jwt"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/helpers"
+	jwtHelpers "ms-bagus-scheduler/helpers/jwt"
+	"ms-bagus-scheduler/models/dto"
 
 	jwt "github.com/dgrijalva/jwt-go"
 )

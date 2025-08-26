@@ -1,7 +1,7 @@
 package delivery_jwt
 
 import (
-	"ms-sv-sim/usecase/usecase_jwt"
+	"ms-bagus-scheduler/usecase/usecase_jwt"
 )
 
 type JwtDeliveryImpl struct {

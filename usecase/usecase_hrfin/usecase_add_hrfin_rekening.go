@@ -1,9 +1,9 @@
 package usecase_hrfin
 
 import (
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
-	"ms-sv-sim/models/entity"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
+	"ms-bagus-scheduler/models/entity"
 )
 
 func (usecase *HrfinUsecaseImpl) AddHrfinRekeningUsecase(kosong interface{}, bodyRequest dto.ReqStructAddHrfinRekening) (httpCode int, res dto.Res) {

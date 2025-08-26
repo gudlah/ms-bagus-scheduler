@@ -2,7 +2,7 @@ package helpers
 
 import (
 	"math"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/models/dto"
 )
 
 func BuildPaginator(page, limit, totalAllRecords, countData int) dto.Paginator {

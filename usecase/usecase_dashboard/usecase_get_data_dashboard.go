@@ -2,8 +2,8 @@ package usecase_dashboard
 
 import (
 	"fmt"
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
 	"strings"
 )
 

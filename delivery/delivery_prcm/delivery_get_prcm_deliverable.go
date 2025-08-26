@@ -3,9 +3,9 @@ package delivery_prcm
 import (
 	"encoding/json"
 	"io"
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
-	"ms-sv-sim/models/entity"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
+	"ms-bagus-scheduler/models/entity"
 
 	"github.com/gin-gonic/gin"
 )

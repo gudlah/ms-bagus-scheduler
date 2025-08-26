@@ -1,7 +1,7 @@
 package usecase_dashboard
 
 import (
-	"ms-sv-sim/repository/repository_database"
+	"ms-bagus-scheduler/repository/repository_database"
 )
 
 type DashboardUsecaseImpl struct {

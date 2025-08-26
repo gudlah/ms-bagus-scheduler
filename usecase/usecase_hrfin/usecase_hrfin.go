@@ -1,6 +1,6 @@
 package usecase_hrfin
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 type HrfinUsecase interface {
 	GetHrfinBpjsUsecase(kosong interface{}, bodyRequest dto.ReqStructPaginationGeneral) (int, dto.Res)

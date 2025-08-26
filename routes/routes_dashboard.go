@@ -1,7 +1,7 @@
 package routes
 
 import (
-	"ms-sv-sim/delivery/delivery_dashboard"
+	"ms-bagus-scheduler/delivery/delivery_dashboard"
 
 	"github.com/gin-gonic/gin"
 )

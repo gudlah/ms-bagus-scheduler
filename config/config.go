@@ -1,7 +1,7 @@
 package config
 
 import (
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/models/dto"
 	"os"
 
 	"github.com/caarlos0/env/v6"

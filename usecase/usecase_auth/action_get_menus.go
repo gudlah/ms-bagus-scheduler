@@ -1,6 +1,6 @@
 package usecase_auth
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 func (usecase *AuthUsecaseImpl) GetMenusAction(kosong interface{}, userId string, menuTypeId int) (menus []dto.ResOutputGetMenus, err error) {
 	dataMenus, err := usecase.DatabaseRepository.GetMenusRepository(userId, menuTypeId)

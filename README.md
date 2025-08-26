@@ -1,4 +1,4 @@
-# ms-sv-sim
+# ms-bagus-scheduler
 
 ###### version: v0.5
 
@@ -27,7 +27,7 @@ go run .
 ### How to Test on Localhost or Development Server
 
 ```
-go test bitbucket.org/ms-sv-sim/test/
+go test bitbucket.org/ms-bagus-scheduler/test/
 ```
 
 ### Environment Variables (Development)

@@ -1,7 +1,7 @@
 package delivery_svi
 
 import (
-	"ms-sv-sim/usecase/usecase_svi"
+	"ms-bagus-scheduler/usecase/usecase_svi"
 
 	"github.com/go-playground/validator/v10"
 )

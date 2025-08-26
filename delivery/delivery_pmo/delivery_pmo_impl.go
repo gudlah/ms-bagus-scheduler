@@ -1,7 +1,7 @@
 package delivery_pmo
 
 import (
-	"ms-sv-sim/usecase/usecase_pmo"
+	"ms-bagus-scheduler/usecase/usecase_pmo"
 
 	"github.com/go-playground/validator/v10"
 )

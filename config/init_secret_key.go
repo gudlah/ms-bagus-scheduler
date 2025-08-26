@@ -2,7 +2,7 @@ package config
 
 import (
 	"errors"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/models/dto"
 	"os"
 )
 

@@ -1,6 +1,6 @@
 package usecase_svmo
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 type SvmoUsecase interface {
 	GetSvmoEventUsecase(kosong interface{}, bodyRequest dto.ReqStructPaginationGeneral) (httpCode int, res dto.Res)

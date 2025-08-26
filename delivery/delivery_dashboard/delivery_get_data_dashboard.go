@@ -1,8 +1,8 @@
 package delivery_dashboard
 
 import (
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
 
 	"github.com/gin-gonic/gin"
 )

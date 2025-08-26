@@ -1,9 +1,9 @@
 package middleware
 
 import (
-	"ms-sv-sim/delivery/delivery_jwt"
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/delivery/delivery_jwt"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
 	"strings"
 
 	"github.com/gin-gonic/gin"

@@ -1,6 +1,6 @@
 package usecase_dashboard
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 type DashboardUsecase interface {
 	GetDataDashboardUsecase(kosong interface{}, userId string) (int, dto.Res)

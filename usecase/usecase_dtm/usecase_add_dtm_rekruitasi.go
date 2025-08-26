@@ -1,9 +1,9 @@
 package usecase_dtm
 
 import (
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
-	"ms-sv-sim/models/entity"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
+	"ms-bagus-scheduler/models/entity"
 )
 
 func (usecase *DtmUsecaseImpl) AddDtmRekruitasiUsecase(kosong interface{}, bodyRequest dto.ReqStructAddDtmRekruitasi) (httpCode int, res dto.Res) {

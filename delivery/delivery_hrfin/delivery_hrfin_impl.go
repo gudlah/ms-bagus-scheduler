@@ -1,7 +1,7 @@
 package delivery_hrfin
 
 import (
-	"ms-sv-sim/usecase/usecase_hrfin"
+	"ms-bagus-scheduler/usecase/usecase_hrfin"
 
 	"github.com/go-playground/validator/v10"
 )

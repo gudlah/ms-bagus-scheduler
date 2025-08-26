@@ -1,9 +1,9 @@
 package usecase_pmo
 
 import (
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
-	"ms-sv-sim/models/entity"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
+	"ms-bagus-scheduler/models/entity"
 )
 
 func (usecase *PmoUsecaseImpl) AddPmoTagihanProjectUsecase(kosong interface{}, bodyRequest dto.ReqStructAddPmoTagihanProject) (httpCode int, res dto.Res) {

@@ -1,7 +1,7 @@
 package helpers
 
 import (
-	"ms-sv-sim/helpers"
+	"ms-bagus-scheduler/helpers"
 	"time"
 
 	jwt "github.com/dgrijalva/jwt-go"

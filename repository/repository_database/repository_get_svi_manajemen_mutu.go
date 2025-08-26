@@ -1,7 +1,7 @@
 package repository_database
 
 import (
-	"ms-sv-sim/models/entity"
+	"ms-bagus-scheduler/models/entity"
 )
 
 func (repository *DatabaseRepositoryImpl) GetSviManajemenMutuRepository(limit, offset int) (res []entity.SviManajemenMutu, err error) {

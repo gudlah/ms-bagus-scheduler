@@ -1,6 +1,6 @@
 package usecase_auth
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 type AuthUsecase interface {
 	GetMenuUsecase(kosong interface{}, userId string) (int, dto.Res)

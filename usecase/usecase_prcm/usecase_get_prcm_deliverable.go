@@ -1,8 +1,8 @@
 package usecase_prcm
 
 import (
-	"ms-sv-sim/helpers"
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/helpers"
+	"ms-bagus-scheduler/models/dto"
 )
 
 func (usecase *PrcmUsecaseImpl) GetPrcmDeliverableUsecase(kosong interface{}, bodyRequest dto.ReqStructPaginationGeneral) (httpCode int, res dto.Res) {

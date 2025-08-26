@@ -1,9 +1,9 @@
 package main
 
 import (
-	"ms-sv-sim/app"
-	"ms-sv-sim/config"
-	"ms-sv-sim/routes"
+	"ms-bagus-scheduler/app"
+	"ms-bagus-scheduler/config"
+	"ms-bagus-scheduler/routes"
 	"os"
 )
 

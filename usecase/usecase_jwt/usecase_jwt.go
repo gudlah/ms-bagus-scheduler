@@ -1,7 +1,7 @@
 package usecase_jwt
 
 import (
-	"ms-sv-sim/models/dto"
+	"ms-bagus-scheduler/models/dto"
 )
 
 type JwtUsecase interface {

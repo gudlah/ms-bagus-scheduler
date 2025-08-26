@@ -1,7 +1,7 @@
 package delivery_dtm
 
 import (
-	"ms-sv-sim/usecase/usecase_dtm"
+	"ms-bagus-scheduler/usecase/usecase_dtm"
 
 	"github.com/go-playground/validator/v10"
 )

@@ -1,6 +1,6 @@
 package usecase_dtm
 
-import "ms-sv-sim/models/dto"
+import "ms-bagus-scheduler/models/dto"
 
 type DtmUsecase interface {
 	GetDtmGajiUsecase(kosong interface{}, bodyRequest dto.ReqStructPaginationGeneral) (int, dto.Res)

@@ -1,7 +1,7 @@
 package delivery_auth
 
 import (
-	"ms-sv-sim/usecase/usecase_auth"
+	"ms-bagus-scheduler/usecase/usecase_auth"
 
 	"github.com/go-playground/validator/v10"
 )

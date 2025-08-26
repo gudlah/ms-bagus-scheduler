@@ -4,7 +4,7 @@ FROM golang:alpine as builder
 # Menyalin kode dari host dan melakukan kompilasi
 WORKDIR /go/src/app
 COPY . ./
-RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix nocgo -o /ms-sv-sim
+RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix nocgo -o /ms-bagus-scheduler
 
 # RUNNING GO BINARY
 FROM alpine:3.8
@@ -22,7 +22,7 @@ RUN mkdir -p /ssl \
     && openssl rsa -in /ssl/privkey.pem -out /ssl/pubkey.pem -pubout -outform PEM
 
 # Menyalin binary Go dari tahap kompilasi
-COPY --from=builder /ms-sv-sim ./
+COPY --from=builder /ms-bagus-scheduler ./
 
 # Opsi untuk menyalin file tambahan
 COPY . .
@@ -31,4 +31,4 @@ COPY . .
 COPY .env.dev .env
 
 # Menjalankan aplikasi
-ENTRYPOINT ["/ms-sv-sim"]
+ENTRYPOINT ["/ms-bagus-scheduler"]

@@ -1,8 +1,8 @@
 package routes
 
 import (
-	"ms-sv-sim/app"
-	"ms-sv-sim/middleware"
+	"ms-bagus-scheduler/app"
+	"ms-bagus-scheduler/middleware"
 
 	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
